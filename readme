@@ -1,0 +1,9 @@
+# Budget Tracker (Expo + Expo Router)
+
+- Ultra-minimal, black/white.
+- Open → Amount focused (numpad) → Add → exit.
+- History grouped by day with daily totals.
+- Local JSON storage via AsyncStorage, future-export ready.
+
+## Run
+npm start
